@@ -1,9 +1,5 @@
 # Dataflex
 
-Orchard Core consists of two distinct projects:
-
-- __Orchard Core Framework__: An application framework for building modular, multi-tenant applications on ASP.NET Core.
-- __Orchard Core CMS__: A Web Content Management System (CMS) built on top of the Orchard Core Framework.
 
 
 ## Build Status
